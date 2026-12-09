@@ -6498,7 +6498,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "yfs:MolexMicrofitPlus2x4"
 			(at 132.08 124.46 0)
 			(hide yes)
 			(show_name no)
