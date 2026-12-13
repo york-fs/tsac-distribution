@@ -89,7 +89,7 @@
 	(footprint "kibuzzard-6B1EFFED"
 		(layer "F.Cu")
 		(uuid "0029bbea-8295-415f-a581-e268290153c4")
-		(at 128.257101 111.9569 180)
+		(at 123.857101 111.9 180)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJMVi0iLCAiTFYrIl0sICJjb2xzIjogMiwgImZvbnQiOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgImhlYWRlciI6ICJGQU5TIiwgImhlYWRlcl9nYXAiOiAwLjIsICJoZWFkZXJfcGFkZGluZyI6IDAuMywgImhlYWRlcl9zaWRlIjogImxlZnQiLCAiaGVhZGVyX3N0eWxlIjogImJhcnMiLCAiaGVhZGVyX3RleHRfaGVpZ2h0IjogMS4yNSwgImxheWVyIjogIkYuU2lsa1MiLCAibGVuZ3RoIjogNy40LCAibGluZV9waXRjaCI6IDEuMywgImxpbmVfd2lkdGgiOiAwLjIsICJtaW5fbGluZV93aWR0aCI6IDAuMTUsICJtaW5fdGV4dF9oZWlnaHQiOiAxLjAsICJyb3dzIjogMSwgInRleHRfaGVpZ2h0IjogMS41LCAid2lkdGgiOiA3LjR9LCAiQ29ubmVjdG9yQWR2YW5jZWQiOiBmYWxzZSwgIkZvbnRDb21ib0JveCI6ICJjZW50dXJ5Z290aGljX2JvbGQiLCAiSGVpZ2h0Q3RybCI6IDIuMCwgIkxheWVyQ29tYm9Cb3giOiAiRi5DdSIsICJMaW5lU3BhY2luZ0N0cmwiOiAxLjUsICJNb2RlIjogIkNvbm5lY3RvciBib3giLCAiTXVsdGlMaW5lVGV4dCI6ICIiLCAiUGFkZGluZ0JvdHRvbUN0cmwiOiAzLjgsICJQYWRkaW5nTGVmdEN0cmwiOiAxMi4wLCAiUGFkZGluZ1JpZ2h0Q3RybCI6IDEyLjAsICJQYWRkaW5nVG9wQ3RybCI6IDMuOCwgIldpZHRoQ3RybCI6IDAuMCwgImFkdmFuY2VkQ2hlY2tib3giOiBmYWxzZSwgImlubGluZUZvcm1hdFRleHRib3giOiBmYWxzZSwgImxpbmVvdmVyU3R5bGVDaG9pY2UiOiAiUm91bmRlZCIsICJsaW5lb3ZlclRoaWNrbmVzc0N0cmwiOiAxfQ==")
 		(property "Reference" "kibuzzard-6B1EFFED"
@@ -809,7 +809,7 @@
 	(footprint "kibuzzard-6B1F004F"
 		(layer "F.Cu")
 		(uuid "0cec37dd-1730-490c-b717-08eae058228f")
-		(at 177 55.8)
+		(at 170.4 55.8)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJPSyIsICJMVi0iXSwgImNvbHMiOiAyLCAiZm9udCI6ICJjZW50dXJ5Z290aGljX2JvbGQiLCAiaGVhZGVyIjogIkFNUyIsICJoZWFkZXJfZ2FwIjogMC4yLCAiaGVhZGVyX3BhZGRpbmciOiAwLjMsICJoZWFkZXJfc2lkZSI6ICJsZWZ0IiwgImhlYWRlcl9zdHlsZSI6ICJiYXJzIiwgImhlYWRlcl90ZXh0X2hlaWdodCI6IDEuMjUsICJsYXllciI6ICJGLlNpbGtTIiwgImxlbmd0aCI6IDcuNCwgImxpbmVfcGl0Y2giOiAxLjMsICJsaW5lX3dpZHRoIjogMC4yLCAibWluX2xpbmVfd2lkdGgiOiAwLjE1LCAibWluX3RleHRfaGVpZ2h0IjogMS4wLCAicm93cyI6IDEsICJ0ZXh0X2hlaWdodCI6IDEuNSwgIndpZHRoIjogNy40fSwgIkNvbm5lY3RvckFkdmFuY2VkIjogZmFsc2UsICJGb250Q29tYm9Cb3giOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgIkhlaWdodEN0cmwiOiAxLjAsICJMYXllckNvbWJvQm94IjogIkYuU2lsa1MiLCAiTGluZVNwYWNpbmdDdHJsIjogMS41LCAiTW9kZSI6ICJMYWJlbCIsICJNdWx0aUxpbmVUZXh0IjogIkdORCIsICJQYWRkaW5nQm90dG9tQ3RybCI6IDMuOCwgIlBhZGRpbmdMZWZ0Q3RybCI6IDQuMCwgIlBhZGRpbmdSaWdodEN0cmwiOiA0LjAsICJQYWRkaW5nVG9wQ3RybCI6IDMuOCwgIldpZHRoQ3RybCI6IDAuMCwgImFkdmFuY2VkQ2hlY2tib3giOiBmYWxzZSwgImlubGluZUZvcm1hdFRleHRib3giOiBmYWxzZSwgImxpbmVvdmVyU3R5bGVDaG9pY2UiOiAiUm91bmRlZCIsICJsaW5lb3ZlclRoaWNrbmVzc0N0cmwiOiAxfQ==")
 		(property "Reference" "kibuzzard-6B1F004F"
@@ -1465,7 +1465,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x2"
 		(layer "F.Cu")
 		(uuid "1d8ea718-8001-44b8-8f0a-34a691ddf4dc")
-		(at 160.0571 117.1569)
+		(at 155.6571 117.1)
 		(tags "2157601002 ")
 		(property "Reference" "J23"
 			(at -1.5 0 0)
@@ -1810,7 +1810,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x2"
 		(layer "F.Cu")
 		(uuid "23532b3d-de55-473d-82a8-e195f4178ba4")
-		(at 172.6569 111.742901 90)
+		(at 166.7319 111.742901 90)
 		(tags "2157601002 ")
 		(property "Reference" "J2"
 			(at -1.5 1.6 90)
@@ -2499,7 +2499,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x2"
 		(layer "F.Cu")
 		(uuid "3983ce29-059a-437b-a4af-6f0422c45a32")
-		(at 139.857101 117.1569)
+		(at 135.457101 117.1)
 		(tags "2157601002 ")
 		(property "Reference" "J61"
 			(at -1.5 0 0)
@@ -3352,7 +3352,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x2"
 		(layer "F.Cu")
 		(uuid "3fa52202-94f3-4355-990a-efdd38501653")
-		(at 119.657101 117.1569)
+		(at 115.257101 117.1)
 		(tags "2157601002 ")
 		(property "Reference" "J64"
 			(at -1.5 1.8 0)
@@ -4204,7 +4204,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "582c2be2-2c3e-400d-95bb-4a9a2ad5f750")
-		(at 159.5 89 180)
+		(at 153.375 89 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
@@ -4350,7 +4350,7 @@
 	(footprint "kibuzzard-6B1EFD7F"
 		(layer "F.Cu")
 		(uuid "59836e92-1dbf-496b-a14b-7a3e1be5e67a")
-		(at 167.7 100.5 -90)
+		(at 161.775 100.5 -90)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJTSUciLCAiTkMiLCAiTFYrIiwgIkxWLSJdLCAiY29scyI6IDQsICJmb250IjogImNlbnR1cnlnb3RoaWNfYm9sZCIsICJoZWFkZXIiOiAiSFYgREVUIiwgImhlYWRlcl9nYXAiOiAwLjIsICJoZWFkZXJfcGFkZGluZyI6IDAuMywgImhlYWRlcl9zaWRlIjogImxlZnQiLCAiaGVhZGVyX3N0eWxlIjogImJhcnMiLCAiaGVhZGVyX3RleHRfaGVpZ2h0IjogMS4yNSwgImxheWVyIjogIkYuU2lsa1MiLCAibGVuZ3RoIjogNy4wLCAibGluZV9waXRjaCI6IDEuMywgImxpbmVfd2lkdGgiOiAwLjIsICJtaW5fbGluZV93aWR0aCI6IDAuMTUsICJtaW5fdGV4dF9oZWlnaHQiOiAxLjAsICJyb3dzIjogMSwgInRleHRfaGVpZ2h0IjogMS41LCAid2lkdGgiOiAxMy40fSwgIkNvbm5lY3RvckFkdmFuY2VkIjogZmFsc2UsICJGb250Q29tYm9Cb3giOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgIkhlaWdodEN0cmwiOiAyLjAsICJMYXllckNvbWJvQm94IjogIkYuQ3UiLCAiTGluZVNwYWNpbmdDdHJsIjogMS41LCAiTW9kZSI6ICJDb25uZWN0b3IgYm94IiwgIk11bHRpTGluZVRleHQiOiAiIiwgIlBhZGRpbmdCb3R0b21DdHJsIjogMy44LCAiUGFkZGluZ0xlZnRDdHJsIjogMy44LCAiUGFkZGluZ1JpZ2h0Q3RybCI6IDMuOCwgIlBhZGRpbmdUb3BDdHJsIjogMy44LCAiV2lkdGhDdHJsIjogMC4wLCAiYWR2YW5jZWRDaGVja2JveCI6IGZhbHNlLCAiaW5saW5lRm9ybWF0VGV4dGJveCI6IGZhbHNlLCAibGluZW92ZXJTdHlsZUNob2ljZSI6ICJSb3VuZGVkIiwgImxpbmVvdmVyVGhpY2tuZXNzQ3RybCI6IDF9")
 		(property "Reference" "kibuzzard-6B1EFD7F"
@@ -5385,7 +5385,7 @@
 	(footprint "TestPoint:TestPoint_Keystone_5019_Miniature"
 		(layer "F.Cu")
 		(uuid "6a8f7799-82f6-4751-9d52-31a264088509")
-		(at 177 58.5)
+		(at 170.4 58.5)
 		(descr "Keystone SMT Miniature Test Point 5019, http://www.keyelco.com/product-pdf.cfm?p=1357")
 		(tags "Test Point")
 		(property "Reference" "TP1"
@@ -5657,7 +5657,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x8"
 		(layer "F.Cu")
 		(uuid "7555629a-5b47-4451-b188-2b91349db35b")
-		(at 172.7 68.000001 90)
+		(at 166.775 68.000001 90)
 		(tags "2157601008 ")
 		(property "Reference" "J31"
 			(at -10.499997 2.3 90)
@@ -6123,7 +6123,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
 		(layer "F.Cu")
 		(uuid "77be1a23-e51d-4f93-8c4d-5de3ee60662c")
-		(at 177 121.5)
+		(at 171 121.5)
 		(descr "Mounting Hole 3.2mm, M3, generated by kicad-footprint-generator mountinghole.py")
 		(tags "mountinghole M3")
 		(property "Reference" "H3"
@@ -6703,7 +6703,7 @@
 	(footprint "kibuzzard-6B1EFFE3"
 		(layer "F.Cu")
 		(uuid "7e82366e-9756-45f9-ba81-1559e42b0b73")
-		(at 148.457101 111.9569 180)
+		(at 144.057101 111.9 180)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJMVi0iLCAiTFYrIl0sICJjb2xzIjogMiwgImZvbnQiOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgImhlYWRlciI6ICJBTVMiLCAiaGVhZGVyX2dhcCI6IDAuMiwgImhlYWRlcl9wYWRkaW5nIjogMC4zLCAiaGVhZGVyX3NpZGUiOiAibGVmdCIsICJoZWFkZXJfc3R5bGUiOiAiYmFycyIsICJoZWFkZXJfdGV4dF9oZWlnaHQiOiAxLjI1LCAibGF5ZXIiOiAiRi5TaWxrUyIsICJsZW5ndGgiOiA3LjQsICJsaW5lX3BpdGNoIjogMS4zLCAibGluZV93aWR0aCI6IDAuMiwgIm1pbl9saW5lX3dpZHRoIjogMC4xNSwgIm1pbl90ZXh0X2hlaWdodCI6IDEuMCwgInJvd3MiOiAxLCAidGV4dF9oZWlnaHQiOiAxLjUsICJ3aWR0aCI6IDcuNH0sICJDb25uZWN0b3JBZHZhbmNlZCI6IGZhbHNlLCAiRm9udENvbWJvQm94IjogImNlbnR1cnlnb3RoaWNfYm9sZCIsICJIZWlnaHRDdHJsIjogMi4wLCAiTGF5ZXJDb21ib0JveCI6ICJGLkN1IiwgIkxpbmVTcGFjaW5nQ3RybCI6IDEuNSwgIk1vZGUiOiAiQ29ubmVjdG9yIGJveCIsICJNdWx0aUxpbmVUZXh0IjogIiIsICJQYWRkaW5nQm90dG9tQ3RybCI6IDMuOCwgIlBhZGRpbmdMZWZ0Q3RybCI6IDEyLjAsICJQYWRkaW5nUmlnaHRDdHJsIjogMTIuMCwgIlBhZGRpbmdUb3BDdHJsIjogMy44LCAiV2lkdGhDdHJsIjogMC4wLCAiYWR2YW5jZWRDaGVja2JveCI6IGZhbHNlLCAiaW5saW5lRm9ybWF0VGV4dGJveCI6IGZhbHNlLCAibGluZW92ZXJTdHlsZUNob2ljZSI6ICJSb3VuZGVkIiwgImxpbmVvdmVyVGhpY2tuZXNzQ3RybCI6IDF9")
 		(property "Reference" "kibuzzard-6B1EFFE3"
@@ -6931,7 +6931,7 @@
 	(footprint "kibuzzard-6B1F0004"
 		(layer "F.Cu")
 		(uuid "85edf2e5-4027-4461-94bc-aca0242f02ca")
-		(at 158.557101 111.9569 180)
+		(at 154.157101 111.9 180)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJPSyIsICJMVi0iXSwgImNvbHMiOiAyLCAiZm9udCI6ICJjZW50dXJ5Z290aGljX2JvbGQiLCAiaGVhZGVyIjogIkFNUyIsICJoZWFkZXJfZ2FwIjogMC4yLCAiaGVhZGVyX3BhZGRpbmciOiAwLjMsICJoZWFkZXJfc2lkZSI6ICJsZWZ0IiwgImhlYWRlcl9zdHlsZSI6ICJiYXJzIiwgImhlYWRlcl90ZXh0X2hlaWdodCI6IDEuMjUsICJsYXllciI6ICJGLlNpbGtTIiwgImxlbmd0aCI6IDcuNCwgImxpbmVfcGl0Y2giOiAxLjMsICJsaW5lX3dpZHRoIjogMC4yLCAibWluX2xpbmVfd2lkdGgiOiAwLjE1LCAibWluX3RleHRfaGVpZ2h0IjogMS4wLCAicm93cyI6IDEsICJ0ZXh0X2hlaWdodCI6IDEuNSwgIndpZHRoIjogNy40fSwgIkNvbm5lY3RvckFkdmFuY2VkIjogZmFsc2UsICJGb250Q29tYm9Cb3giOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgIkhlaWdodEN0cmwiOiAyLjAsICJMYXllckNvbWJvQm94IjogIkYuQ3UiLCAiTGluZVNwYWNpbmdDdHJsIjogMS41LCAiTW9kZSI6ICJDb25uZWN0b3IgYm94IiwgIk11bHRpTGluZVRleHQiOiAiIiwgIlBhZGRpbmdCb3R0b21DdHJsIjogMy44LCAiUGFkZGluZ0xlZnRDdHJsIjogMTIuMCwgIlBhZGRpbmdSaWdodEN0cmwiOiAxMi4wLCAiUGFkZGluZ1RvcEN0cmwiOiAzLjgsICJXaWR0aEN0cmwiOiAwLjAsICJhZHZhbmNlZENoZWNrYm94IjogZmFsc2UsICJpbmxpbmVGb3JtYXRUZXh0Ym94IjogZmFsc2UsICJsaW5lb3ZlclN0eWxlQ2hvaWNlIjogIlJvdW5kZWQiLCAibGluZW92ZXJUaGlja25lc3NDdHJsIjogMX0=")
 		(property "Reference" "kibuzzard-6B1F0004"
@@ -7221,7 +7221,7 @@
 	(footprint "kibuzzard-6B1EFFE9"
 		(layer "F.Cu")
 		(uuid "85fc0bad-6b1a-4196-a683-d2f615f67f8b")
-		(at 138.357101 111.9569 180)
+		(at 133.957101 111.9 180)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJMVi0iLCAiTFYrIl0sICJjb2xzIjogMiwgImZvbnQiOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgImhlYWRlciI6ICJGQU5TIiwgImhlYWRlcl9nYXAiOiAwLjIsICJoZWFkZXJfcGFkZGluZyI6IDAuMywgImhlYWRlcl9zaWRlIjogImxlZnQiLCAiaGVhZGVyX3N0eWxlIjogImJhcnMiLCAiaGVhZGVyX3RleHRfaGVpZ2h0IjogMS4yNSwgImxheWVyIjogIkYuU2lsa1MiLCAibGVuZ3RoIjogNy40LCAibGluZV9waXRjaCI6IDEuMywgImxpbmVfd2lkdGgiOiAwLjIsICJtaW5fbGluZV93aWR0aCI6IDAuMTUsICJtaW5fdGV4dF9oZWlnaHQiOiAxLjAsICJyb3dzIjogMSwgInRleHRfaGVpZ2h0IjogMS41LCAid2lkdGgiOiA3LjR9LCAiQ29ubmVjdG9yQWR2YW5jZWQiOiBmYWxzZSwgIkZvbnRDb21ib0JveCI6ICJjZW50dXJ5Z290aGljX2JvbGQiLCAiSGVpZ2h0Q3RybCI6IDIuMCwgIkxheWVyQ29tYm9Cb3giOiAiRi5DdSIsICJMaW5lU3BhY2luZ0N0cmwiOiAxLjUsICJNb2RlIjogIkNvbm5lY3RvciBib3giLCAiTXVsdGlMaW5lVGV4dCI6ICIiLCAiUGFkZGluZ0JvdHRvbUN0cmwiOiAzLjgsICJQYWRkaW5nTGVmdEN0cmwiOiAxMi4wLCAiUGFkZGluZ1JpZ2h0Q3RybCI6IDEyLjAsICJQYWRkaW5nVG9wQ3RybCI6IDMuOCwgIldpZHRoQ3RybCI6IDAuMCwgImFkdmFuY2VkQ2hlY2tib3giOiBmYWxzZSwgImlubGluZUZvcm1hdFRleHRib3giOiBmYWxzZSwgImxpbmVvdmVyU3R5bGVDaG9pY2UiOiAiUm91bmRlZCIsICJsaW5lb3ZlclRoaWNrbmVzc0N0cmwiOiAxfQ==")
 		(property "Reference" "kibuzzard-6B1EFFE9"
@@ -7659,7 +7659,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x2"
 		(layer "F.Cu")
 		(uuid "8d38c461-513c-4291-aef8-ad7e4d57c1ac")
-		(at 149.9571 117.1569)
+		(at 145.5571 117.1)
 		(tags "2157601002 ")
 		(property "Reference" "J21"
 			(at -1.5 0 0)
@@ -8560,7 +8560,7 @@
 	(footprint "kibuzzard-6B1EF96F"
 		(layer "F.Cu")
 		(uuid "9abaefb6-8a68-47d9-bd2e-59cbf4a1b9e5")
-		(at 167.7 78.499999 -90)
+		(at 161.775 78.499999 -90)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJMVi0iLCAiTFYrIiwgIk5DIiwgIk5DIiwgIlBXTSIsICJOQyIsICJOQyIsICJPSyJdLCAiY29scyI6IDgsICJmb250IjogImNlbnR1cnlnb3RoaWNfYm9sZCIsICJoZWFkZXIiOiAiSU1EIiwgImhlYWRlcl9nYXAiOiAwLjIsICJoZWFkZXJfcGFkZGluZyI6IDAuMywgImhlYWRlcl9zaWRlIjogImxlZnQiLCAiaGVhZGVyX3N0eWxlIjogImJhcnMiLCAiaGVhZGVyX3RleHRfaGVpZ2h0IjogMS4yNSwgImxheWVyIjogIkYuU2lsa1MiLCAibGVuZ3RoIjogNy4wLCAibGluZV9waXRjaCI6IDEuMywgImxpbmVfd2lkdGgiOiAwLjIsICJtaW5fbGluZV93aWR0aCI6IDAuMTUsICJtaW5fdGV4dF9oZWlnaHQiOiAxLjAsICJyb3dzIjogMSwgInRleHRfaGVpZ2h0IjogMS41LCAid2lkdGgiOiAyNS40fSwgIkNvbm5lY3RvckFkdmFuY2VkIjogZmFsc2UsICJGb250Q29tYm9Cb3giOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgIkhlaWdodEN0cmwiOiAyLjAsICJMYXllckNvbWJvQm94IjogIkYuQ3UiLCAiTGluZVNwYWNpbmdDdHJsIjogMS41LCAiTW9kZSI6ICJDb25uZWN0b3IgYm94IiwgIk11bHRpTGluZVRleHQiOiAiIiwgIlBhZGRpbmdCb3R0b21DdHJsIjogMy44LCAiUGFkZGluZ0xlZnRDdHJsIjogMy44LCAiUGFkZGluZ1JpZ2h0Q3RybCI6IDMuOCwgIlBhZGRpbmdUb3BDdHJsIjogMy44LCAiV2lkdGhDdHJsIjogMC4wLCAiYWR2YW5jZWRDaGVja2JveCI6IGZhbHNlLCAiaW5saW5lRm9ybWF0VGV4dGJveCI6IGZhbHNlLCAibGluZW92ZXJTdHlsZUNob2ljZSI6ICJSb3VuZGVkIiwgImxpbmVvdmVyVGhpY2tuZXNzQ3RybCI6IDF9")
 		(property "Reference" "kibuzzard-6B1EF96F"
@@ -9818,7 +9818,7 @@
 	(footprint "kibuzzard-6B1EFDE5"
 		(layer "F.Cu")
 		(uuid "a4ca3fe1-25c4-4a2a-8a9e-f3163bb8c2b3")
-		(at 168.2 113.2 -90)
+		(at 162.275 113.2 -90)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJTRE4iLCAiU0ROIl0sICJjb2xzIjogMiwgImZvbnQiOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgImhlYWRlciI6ICJIVklMIiwgImhlYWRlcl9nYXAiOiAwLjIsICJoZWFkZXJfcGFkZGluZyI6IDAuMywgImhlYWRlcl9zaWRlIjogImxlZnQiLCAiaGVhZGVyX3N0eWxlIjogImJhcnMiLCAiaGVhZGVyX3RleHRfaGVpZ2h0IjogMS4yNSwgImxheWVyIjogIkYuU2lsa1MiLCAibGVuZ3RoIjogNi4wLCAibGluZV9waXRjaCI6IDEuMywgImxpbmVfd2lkdGgiOiAwLjIsICJtaW5fbGluZV93aWR0aCI6IDAuMTUsICJtaW5fdGV4dF9oZWlnaHQiOiAxLjAsICJyb3dzIjogMSwgInRleHRfaGVpZ2h0IjogMS41LCAid2lkdGgiOiA3LjR9LCAiQ29ubmVjdG9yQWR2YW5jZWQiOiBmYWxzZSwgIkZvbnRDb21ib0JveCI6ICJjZW50dXJ5Z290aGljX2JvbGQiLCAiSGVpZ2h0Q3RybCI6IDIuMCwgIkxheWVyQ29tYm9Cb3giOiAiRi5DdSIsICJMaW5lU3BhY2luZ0N0cmwiOiAxLjUsICJNb2RlIjogIkNvbm5lY3RvciBib3giLCAiTXVsdGlMaW5lVGV4dCI6ICIiLCAiUGFkZGluZ0JvdHRvbUN0cmwiOiAzLjgsICJQYWRkaW5nTGVmdEN0cmwiOiAzLjgsICJQYWRkaW5nUmlnaHRDdHJsIjogMy44LCAiUGFkZGluZ1RvcEN0cmwiOiAzLjgsICJXaWR0aEN0cmwiOiAwLjAsICJhZHZhbmNlZENoZWNrYm94IjogZmFsc2UsICJpbmxpbmVGb3JtYXRUZXh0Ym94IjogZmFsc2UsICJsaW5lb3ZlclN0eWxlQ2hvaWNlIjogIlJvdW5kZWQiLCAibGluZW92ZXJUaGlja25lc3NDdHJsIjogMX0=")
 		(property "Reference" "kibuzzard-6B1EFDE5"
@@ -10162,7 +10162,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x2"
 		(layer "F.Cu")
 		(uuid "a8af7aa2-a63a-4f7f-8d8d-8991c1fd02bb")
-		(at 129.757101 117.1569)
+		(at 125.357101 117.1)
 		(tags "2157601002 ")
 		(property "Reference" "J63"
 			(at -1.5 1.8 0)
@@ -10506,7 +10506,7 @@
 	(footprint "kibuzzard-6B1EFFF2"
 		(layer "F.Cu")
 		(uuid "ae2f6419-60ad-4f02-b543-cd8f0e99caac")
-		(at 118.157101 111.9569 180)
+		(at 113.757101 111.9 180)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiWyIsICJDYXBSaWdodENob2ljZSI6ICJdIiwgIkNvbm5lY3RvciI6IHsiYmFyX2dhcCI6IDAuMSwgImNlbGxfcGFkZGluZyI6IDAuMiwgImNlbGxzIjogWyJMVi0iLCAiTFYrIl0sICJjb2xzIjogMiwgImZvbnQiOiAiY2VudHVyeWdvdGhpY19ib2xkIiwgImhlYWRlciI6ICJGQU5TIiwgImhlYWRlcl9nYXAiOiAwLjIsICJoZWFkZXJfcGFkZGluZyI6IDAuMywgImhlYWRlcl9zaWRlIjogImxlZnQiLCAiaGVhZGVyX3N0eWxlIjogImJhcnMiLCAiaGVhZGVyX3RleHRfaGVpZ2h0IjogMS4yNSwgImxheWVyIjogIkYuU2lsa1MiLCAibGVuZ3RoIjogNy40LCAibGluZV9waXRjaCI6IDEuMywgImxpbmVfd2lkdGgiOiAwLjIsICJtaW5fbGluZV93aWR0aCI6IDAuMTUsICJtaW5fdGV4dF9oZWlnaHQiOiAxLjAsICJyb3dzIjogMSwgInRleHRfaGVpZ2h0IjogMS41LCAid2lkdGgiOiA3LjR9LCAiQ29ubmVjdG9yQWR2YW5jZWQiOiBmYWxzZSwgIkZvbnRDb21ib0JveCI6ICJjZW50dXJ5Z290aGljX2JvbGQiLCAiSGVpZ2h0Q3RybCI6IDIuMCwgIkxheWVyQ29tYm9Cb3giOiAiRi5DdSIsICJMaW5lU3BhY2luZ0N0cmwiOiAxLjUsICJNb2RlIjogIkNvbm5lY3RvciBib3giLCAiTXVsdGlMaW5lVGV4dCI6ICIiLCAiUGFkZGluZ0JvdHRvbUN0cmwiOiAzLjgsICJQYWRkaW5nTGVmdEN0cmwiOiAxMi4wLCAiUGFkZGluZ1JpZ2h0Q3RybCI6IDEyLjAsICJQYWRkaW5nVG9wQ3RybCI6IDMuOCwgIldpZHRoQ3RybCI6IDAuMCwgImFkdmFuY2VkQ2hlY2tib3giOiBmYWxzZSwgImlubGluZUZvcm1hdFRleHRib3giOiBmYWxzZSwgImxpbmVvdmVyU3R5bGVDaG9pY2UiOiAiUm91bmRlZCIsICJsaW5lb3ZlclRoaWNrbmVzc0N0cmwiOiAxfQ==")
 		(property "Reference" "kibuzzard-6B1EFFF2"
@@ -11081,7 +11081,7 @@
 	(footprint "yfs:MolexMicrofitPlus1x4"
 		(layer "F.Cu")
 		(uuid "d91b6e70-c3d5-44ab-b6f5-d85baf3b7687")
-		(at 172.7 96 90)
+		(at 166.775 96 90)
 		(tags "2157601004 ")
 		(property "Reference" "J4"
 			(at -4.499999 2 90)
@@ -13045,7 +13045,7 @@
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "dc9745d9-7f2a-4251-a435-674a3d4f78de")
-		(at 159.5 80 180)
+		(at 153.375 80 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R4"
@@ -15239,7 +15239,7 @@
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
 		(layer "F.Cu")
 		(uuid "eca86a4c-3f55-4628-9050-396e29d25956")
-		(at 177 49.5)
+		(at 171 49.5)
 		(descr "Mounting Hole 3.2mm, M3, generated by kicad-footprint-generator mountinghole.py")
 		(tags "mountinghole M3")
 		(property "Reference" "H4"
@@ -18536,18 +18536,18 @@
 	)
 	(gr_line
 		(start 126 44.5)
-		(end 177 44.5)
+		(end 171 44.5)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
 		(layer "Edge.Cuts")
 		(uuid "637d7472-9da9-4f06-a464-d25083ac6247")
 	)
 	(gr_arc
-		(start 177 44.5)
-		(mid 180.535534 45.964466)
-		(end 182 49.5)
+		(start 171 44.5)
+		(mid 174.535534 45.964466)
+		(end 176 49.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -18556,18 +18556,18 @@
 		(uuid "171c0944-52fe-48c7-bc1d-2b3736e8cff6")
 	)
 	(gr_line
-		(start 177 126.5)
+		(start 171 126.5)
 		(end 95 126.5)
 		(stroke
 			(width 0.05)
-			(type default)
+			(type solid)
 		)
 		(layer "Edge.Cuts")
 		(uuid "5b5222c2-bc5f-4365-a929-c21dd7276f5c")
 	)
 	(gr_line
-		(start 182 49.5)
-		(end 182 88.5)
+		(start 176 49.5)
+		(end 176 88.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -18576,9 +18576,9 @@
 		(uuid "c128ba62-31ef-45bf-b634-7c5b67841201")
 	)
 	(gr_arc
-		(start 182 121.5)
-		(mid 180.535534 125.035534)
-		(end 177 126.5)
+		(start 176 121.5)
+		(mid 174.535534 125.035534)
+		(end 171 126.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -18587,8 +18587,8 @@
 		(uuid "39fa5250-a1f9-4f58-ba64-6bdd5ce440e4")
 	)
 	(gr_line
-		(start 182 121.5)
-		(end 182 88.5)
+		(start 176 121.5)
+		(end 176 88.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -19835,7 +19835,7 @@
 		)
 	)
 	(barcode
-		(at 155.3 85.6 0)
+		(at 149.175 85.6 0)
 		(layer "B.SilkS")
 		(size 11 11)
 		(text "https://www.yorkformulastudent.com/")
