@@ -800,8 +800,8 @@
     ]
   ],
   "text_variables": {
-    "PCB_DATE": "JUN 2026",
-    "REVISION": "A"
+    "PCB_DATE": "DEC 2026",
+    "REVISION": "B"
   },
   "tuning_profiles": {
     "meta": {
