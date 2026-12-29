@@ -7,16 +7,18 @@
 ![DRC Status](https://img.shields.io/endpoint?url=https%3A%2F%2Fyork-fs.github.io%2Ftsac-distribution%2Fdrc.json)
 
 The TSAC distribution board is the interface between the PCBs inside the TSAC and the rest of the LVS. It connects to
-the rear distribution board on the car, or the charger distribution board when charging, via a 23-pin AMPSEAL connector.
+the rear distribution board on the car, or the charger distribution board when charging, via a 35-pin AMPSEAL connector.
 
 [Latest Release](https://github.com/york-fs/tsac-distribution/releases/latest)
 [Interactive BOM](https://york-fs.github.io/tsac-distribution/ibom.html)
 
 ## Features
 
-* **BMS, IMD, Precharge, and HV Detection Connections**
+* **AMS, IMD, Precharge, and HV Detection Connections**
 * **Three Fan Power Outputs**
 * **High Voltage Interlock Loop (HVIL) in the Shutdown Circuit**
+* **Separate Shutdown Circuit Paths for the AMS Board and Precharge**
+* **AMS and IMD Reset and Warning Light Connections**
 * **Split Termination for the CAN Bus**
 
 ![Render Preview](docs/render.jpg)
